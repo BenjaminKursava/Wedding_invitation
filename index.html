@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Rima Parvin &amp; Shanavas — Ring Exchange Invitation</title>
+  <meta name="description" content="You are warmly invited to the Ring Exchange of Rima Parvin & Shanavas on 04 January 2027 (04-01-27), 12 PM to 3 PM at Blanco Convention Centre." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+<body>
+  <!-- FULL-BLEED BACKGROUND IMAGE: invitation.jpeg -->
+  <div class="scene-backdrop" aria-hidden="true">
+    <div class="scene-photo" id="scene-photo"></div>
+    <div class="scene-scrim"></div>
+    <div class="scene-grain"></div>
+    <div id="bokeh-field" class="bokeh-field"></div>
+  </div>
+
+  <!-- STAGE 1: LUXURY SILK-OLIVE GATEFOLD COVER -->
+  <main id="cover-stage" class="cover-stage" aria-label="Invitation cover">
+    <!-- Split sliding silk-velvet doors -->
+    <div class="gatefold-panel gatefold-left" aria-hidden="true">
+      <div class="gatefold-trim"></div>
+    </div>
+    <div class="gatefold-panel gatefold-right" aria-hidden="true">
+      <div class="gatefold-trim"></div>
+    </div>
+
+    <div class="cover-content">
+      <p class="cover-prelude">An Invitation to Celebrate</p>
+      <p class="cover-theme">The Ring Exchange of</p>
+
+      <h1 class="cover-names">
+        <span>Rima Parvin</span>
+        <span class="cover-amp">&amp;</span>
+        <span>Shanavas</span>
+      </h1>
+
+      <button
+        id="open-invite-btn"
+        class="seal-trigger"
+        type="button"
+        aria-label="Open Ring Exchange Invitation for Rima Parvin and Shanavas"
+      >
+        <span class="seal-halo" aria-hidden="true"></span>
+        <span class="seal-orbit" aria-hidden="true"></span>
+        <span class="seal-core">
+          <svg class="seal-rings-svg" viewBox="0 0 88 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <!-- Classic band -->
+            <circle cx="33" cy="28" r="14" stroke="#E8D4AE" stroke-width="1.8" />
+            <circle cx="33" cy="28" r="11.4" stroke="#E8D4AE" stroke-width="0.6" opacity="0.55" />
+            <!-- Solitaire engagement ring -->
+            <circle cx="55" cy="28" r="14" stroke="#FAF3E3" stroke-width="1.8" />
+            <circle cx="55" cy="28" r="11.4" stroke="#E8D4AE" stroke-width="0.6" opacity="0.55" />
+            <!-- Faceted diamond -->
+            <polygon points="55,4 61,10.5 55,16.5 49,10.5" fill="#FFFBF2" stroke="#E8D4AE" stroke-width="1.2" />
+            <line x1="49" y1="10.5" x2="61" y2="10.5" stroke="#C9A86A" stroke-width="0.85" />
+            <line x1="55" y1="4" x2="55" y2="16.5" stroke="#C9A86A" stroke-width="0.7" opacity="0.7" />
+            <!-- Star glint -->
+            <path d="M44 6L45 9.5L48.5 10.5L45 11.5L44 15L43 11.5L39.5 10.5L43 9.5L44 6Z" fill="#F7ECD4" />
+          </svg>
+          <span class="seal-initials">R &amp; S</span>
+        </span>
+        <span class="seal-cta">Tap to Unveil</span>
+      </button>
+
+      <div class="cover-footer-meta">
+        <span>04 &middot; 01 &middot; 2027</span>
+        <span class="meta-dot" aria-hidden="true"></span>
+        <span>Blanco Convention Centre</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- STAGE 2: EDITORIAL GLASS & ARCH INVITATION SUITE -->
+  <section
+    id="invitation-stage"
+    class="invitation-stage"
+    aria-label="Ring Exchange Ceremony Invitation"
+    aria-hidden="true"
+  >
+    <!-- Floating Top Navigation Bar -->
+    <header class="topbar">
+      <div class="topbar-brand">
+        <svg class="topbar-rings" viewBox="0 0 46 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="17" cy="13" r="7.5" stroke="#E8D4AE" stroke-width="1.4" />
+          <circle cx="29" cy="13" r="7.5" stroke="#FAF3E3" stroke-width="1.4" />
+          <polygon points="29,2 31.8,5 29,7.8 26.2,5" fill="#FFFBF2" stroke="#E8D4AE" stroke-width="0.9" />
+        </svg>
+        <span class="topbar-title">R &amp; S &middot; 04.01.27</span>
+      </div>
+
+      <div class="topbar-controls">
+        <button
+          id="music-toggle-btn"
+          class="music-pill"
+          type="button"
+          aria-label="Toggle romantic background music"
+          aria-pressed="true"
+        >
+          <span class="equalizer" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+          <span id="music-pill-label">Music On</span>
+        </button>
+
+        <button id="replay-cover-btn" class="ghost-pill" type="button">
+          Cover
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Editorial Spread -->
+    <div class="editorial-spread">
+      <!-- Left: Unobstructed Arched Portrait Cameo of invitation.jpeg -->
+      <figure class="arch-showcase">
+        <div class="arch-frame">
+          <div class="arch-photo" role="img" aria-label="Couple holding hands wearing engagement and wedding rings"></div>
+          <div class="arch-glint" aria-hidden="true"></div>
+          <div class="arch-inner-line" aria-hidden="true"></div>
+          <figcaption class="arch-caption">
+            <span class="arch-caption-kicker">Ring Exchange</span>
+            <span class="arch-caption-sub">Two Hearts &middot; One Eternal Promise</span>
+          </figcaption>
+        </div>
+      </figure>
+
+      <!-- Right: Smoked Olive Frosted Glass Invitation Card -->
+      <article class="invite-glass-card">
+        <div class="card-corner card-corner-tl" aria-hidden="true"></div>
+        <div class="card-corner card-corner-br" aria-hidden="true"></div>
+
+        <p class="bismillah" lang="ar" dir="rtl">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+
+        <div class="theme-pill">
+          <svg class="theme-pill-icon" viewBox="0 0 36 20" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="13" cy="11" r="6" stroke="#E8D4AE" stroke-width="1.3" />
+            <circle cx="23" cy="11" r="6" stroke="#FAF3E3" stroke-width="1.3" />
+            <polygon points="23,1.5 25.4,4.2 23,6.6 20.6,4.2" fill="#FFFBF2" />
+          </svg>
+          <span>Ring Exchange Ceremony</span>
+        </div>
+
+        <h2 class="invite-names">
+          <span class="name-line">Rima Parvin</span>
+          <span class="name-ampersand">&amp;</span>
+          <span class="name-line">Shanavas</span>
+        </h2>
+
+        <p class="invite-verse">
+          With the blessings of God and our families, we joyfully invite you to witness the
+          <strong>Ring Exchange</strong> of Rima Parvin &amp; Shanavas. Your presence, warmth, and
+          du&rsquo;as will make this cherished beginning truly complete.
+        </p>
+
+        <!-- Clean Architectural Detail Rows -->
+        <div class="details-ledger" aria-label="Event details">
+          <div class="ledger-cell">
+            <span class="ledger-label">Date</span>
+            <span class="ledger-value">Monday, 04 January 2027</span>
+            <span class="ledger-sub">04-01-27</span>
+          </div>
+
+          <div class="ledger-cell">
+            <span class="ledger-label">Time</span>
+            <span class="ledger-value">12:00 PM &ndash; 3:00 PM</span>
+            <span class="ledger-sub">Afternoon Ceremony</span>
+          </div>
+
+          <div class="ledger-cell ledger-cell-wide">
+            <span class="ledger-label">Venue</span>
+            <span class="ledger-value">Blanco Convention Centre</span>
+          </div>
+        </div>
+
+        <!-- Tabular Countdown -->
+        <div class="countdown-bar" aria-label="Countdown to Ring Exchange">
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-days">--</span>
+            <span class="cd-label">Days</span>
+          </div>
+          <span class="cd-divider" aria-hidden="true"></span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-hours">--</span>
+            <span class="cd-label">Hours</span>
+          </div>
+          <span class="cd-divider" aria-hidden="true"></span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-mins">--</span>
+            <span class="cd-label">Mins</span>
+          </div>
+          <span class="cd-divider" aria-hidden="true"></span>
+          <div class="cd-unit">
+            <span class="cd-num" id="cd-secs">--</span>
+            <span class="cd-label">Secs</span>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-row">
+          <a
+            class="btn-primary"
+            href="https://www.google.com/maps/search/?api=1&query=Blanco+Convention+Centre"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+              <circle cx="12" cy="10" r="3"></circle>
+            </svg>
+            <span>View Location</span>
+          </a>
+
+          <button id="add-calendar-btn" class="btn-secondary" type="button">
+            <svg class="btn-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Save the Date</span>
+          </button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <audio id="bg-music" src="./i_guess_i_am_in_love.mpeg" loop preload="auto"></audio>
+
+  <script src="script.js?v=4"></script>
+</body>
+</html>
